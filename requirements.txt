@@ -1,0 +1,8 @@
+streamlit
+pypdf
+plotly
+PyMuPDF
+pytesseract
+Pillow
+bcrypt
+cryptography
